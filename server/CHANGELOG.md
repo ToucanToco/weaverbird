@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## [0.62.3] - 2026-12-29
+
 ### Changed
 
 - Deps: allow `python-dateutil` v3 and v4
